@@ -1,0 +1,3 @@
+Computer networks connect hosts through protocols.
+This sample ASCII file is used by the TCP reverse client.
+Every block is reversed by the server, and the client writes the full file in reverse order.

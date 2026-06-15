@@ -1,0 +1,92 @@
+2026-06-14 22:42:13.581 INFO server listening host=127.0.0.1 port=9101
+2026-06-14 22:42:14.335 INFO input file=input_ascii.txt bytes=202 lmin=20 lmax=40 seed=42 blocks=7
+2026-06-14 22:42:14.338 INFO input file=input_ascii.txt bytes=202 lmin=20 lmax=40 seed=43 blocks=7
+2026-06-14 22:42:14.364 INFO connected server=127.0.0.1:9101
+2026-06-14 22:42:14.364 INFO send type=Initialization N=7
+2026-06-14 22:42:14.365 INFO accepted client=127.0.0.1:2221
+2026-06-14 22:42:14.365 INFO recv client=127.0.0.1:2221 type=Initialization N=7
+2026-06-14 22:42:14.365 INFO send client=127.0.0.1:2221 type=agree
+2026-06-14 22:42:14.365 INFO recv type=agree
+2026-06-14 22:42:14.365 INFO send type=reverseRequest index=1 length=40
+2026-06-14 22:42:14.365 INFO accepted client=127.0.0.1:2222
+2026-06-14 22:42:14.365 INFO recv client=127.0.0.1:2221 type=reverseRequest index=1 length=40
+2026-06-14 22:42:14.365 INFO send client=127.0.0.1:2221 type=reverseAnswer index=1 length=40
+2026-06-14 22:42:14.365 INFO recv type=reverseAnswer index=1 length=40
+2026-06-14 22:42:14.366 INFO recv client=127.0.0.1:2221 type=reverseRequest index=2 length=23
+2026-06-14 22:42:14.366 INFO send type=reverseRequest index=2 length=23
+2026-06-14 22:42:14.366 INFO send client=127.0.0.1:2221 type=reverseAnswer index=2 length=23
+2026-06-14 22:42:14.366 INFO recv type=reverseAnswer index=2 length=23
+2026-06-14 22:42:14.366 INFO send type=reverseRequest index=3 length=20
+2026-06-14 22:42:14.366 INFO recv client=127.0.0.1:2221 type=reverseRequest index=3 length=20
+2026-06-14 22:42:14.366 INFO send client=127.0.0.1:2221 type=reverseAnswer index=3 length=20
+2026-06-14 22:42:14.366 INFO recv type=reverseAnswer index=3 length=20
+2026-06-14 22:42:14.366 INFO recv client=127.0.0.1:2221 type=reverseRequest index=4 length=28
+2026-06-14 22:42:14.366 INFO send type=reverseRequest index=4 length=28
+2026-06-14 22:42:14.366 INFO send client=127.0.0.1:2221 type=reverseAnswer index=4 length=28
+2026-06-14 22:42:14.366 INFO recv type=reverseAnswer index=4 length=28
+2026-06-14 22:42:14.366 INFO send type=reverseRequest index=5 length=27
+2026-06-14 22:42:14.366 INFO recv client=127.0.0.1:2221 type=reverseRequest index=5 length=27
+2026-06-14 22:42:14.366 INFO send client=127.0.0.1:2221 type=reverseAnswer index=5 length=27
+2026-06-14 22:42:14.366 INFO recv type=reverseAnswer index=5 length=27
+2026-06-14 22:42:14.366 INFO send type=reverseRequest index=6 length=27
+2026-06-14 22:42:14.366 INFO recv client=127.0.0.1:2221 type=reverseRequest index=6 length=27
+2026-06-14 22:42:14.366 INFO send client=127.0.0.1:2221 type=reverseAnswer index=6 length=27
+2026-06-14 22:42:14.366 INFO recv type=reverseAnswer index=6 length=27
+2026-06-14 22:42:14.366 INFO recv client=127.0.0.1:2221 type=reverseRequest index=7 length=37
+2026-06-14 22:42:14.366 INFO send client=127.0.0.1:2221 type=reverseAnswer index=7 length=37
+2026-06-14 22:42:14.366 INFO recv type=reverseAnswer index=7 length=37
+2026-06-14 22:42:14.366 INFO closed client=127.0.0.1:2221
+2026-06-14 22:42:14.367 INFO wrote reversed output=output_reversed_a.txt bytes=202
+2026-06-14 22:42:14.385 INFO connected server=127.0.0.1:9101
+2026-06-14 22:42:14.385 INFO recv client=127.0.0.1:2222 type=Initialization N=7
+2026-06-14 22:42:14.385 INFO recv type=agree
+2026-06-14 22:42:14.385 INFO send client=127.0.0.1:2222 type=agree
+2026-06-14 22:42:14.385 INFO recv client=127.0.0.1:2222 type=reverseRequest index=1 length=21
+2026-06-14 22:42:14.385 INFO send type=reverseRequest index=1 length=21
+2026-06-14 22:42:14.385 INFO send client=127.0.0.1:2222 type=reverseAnswer index=1 length=21
+2026-06-14 22:42:14.385 INFO recv type=reverseAnswer index=1 length=21
+2026-06-14 22:42:14.385 INFO send type=reverseRequest index=2 length=29
+2026-06-14 22:42:14.385 INFO recv client=127.0.0.1:2222 type=reverseRequest index=2 length=29
+2026-06-14 22:42:14.385 INFO send client=127.0.0.1:2222 type=reverseAnswer index=2 length=29
+2026-06-14 22:42:14.385 INFO recv type=reverseAnswer index=2 length=29
+2026-06-14 22:42:14.385 INFO recv client=127.0.0.1:2222 type=reverseRequest index=3 length=24
+2026-06-14 22:42:14.385 INFO send client=127.0.0.1:2222 type=reverseAnswer index=3 length=24
+2026-06-14 22:42:14.385 INFO recv type=reverseAnswer index=3 length=24
+2026-06-14 22:42:14.385 INFO send type=reverseRequest index=4 length=34
+2026-06-14 22:42:14.385 INFO recv client=127.0.0.1:2222 type=reverseRequest index=4 length=34
+2026-06-14 22:42:14.386 INFO send client=127.0.0.1:2222 type=reverseAnswer index=4 length=34
+2026-06-14 22:42:14.386 INFO recv type=reverseAnswer index=4 length=34
+2026-06-14 22:42:14.386 INFO send type=reverseRequest index=5 length=31
+2026-06-14 22:42:14.386 INFO recv client=127.0.0.1:2222 type=reverseRequest index=5 length=31
+2026-06-14 22:42:14.386 INFO send client=127.0.0.1:2222 type=reverseAnswer index=5 length=31
+2026-06-14 22:42:14.386 INFO recv type=reverseAnswer index=5 length=31
+2026-06-14 22:42:14.386 INFO send type=reverseRequest index=6 length=23
+2026-06-14 22:42:14.386 INFO recv client=127.0.0.1:2222 type=reverseRequest index=6 length=23
+2026-06-14 22:42:14.386 INFO send client=127.0.0.1:2222 type=reverseAnswer index=6 length=23
+2026-06-14 22:42:14.386 INFO recv type=reverseAnswer index=6 length=23
+2026-06-14 22:42:14.386 INFO send type=reverseRequest index=7 length=40
+2026-06-14 22:42:14.386 INFO recv client=127.0.0.1:2222 type=reverseRequest index=7 length=40
+2026-06-14 22:42:14.386 INFO recv type=reverseAnswer index=7 length=40
+2026-06-14 22:42:14.386 INFO send client=127.0.0.1:2222 type=reverseAnswer index=7 length=40
+2026-06-14 22:42:14.386 INFO closed client=127.0.0.1:2222
+2026-06-14 22:42:14.386 INFO wrote reversed output=output_reversed_b.txt bytes=202
+2026-06-15 18:31:37.916 INFO server listening host=0.0.0.0 port=9001
+2026-06-15 18:32:09.461 INFO input file=input_ascii.txt bytes=202 lmin=50 lmax=100 seed=42 blocks=3
+2026-06-15 18:32:09.491 INFO connected server=127.0.0.1:9001
+2026-06-15 18:32:09.491 INFO send type=Initialization N=3
+2026-06-15 18:32:09.491 INFO accepted client=127.0.0.1:10531
+2026-06-15 18:32:09.491 INFO recv client=127.0.0.1:10531 type=Initialization N=3
+2026-06-15 18:32:09.491 INFO send client=127.0.0.1:10531 type=agree
+2026-06-15 18:32:09.491 INFO recv type=agree
+2026-06-15 18:32:09.492 INFO send type=reverseRequest index=1 length=90
+2026-06-15 18:32:09.492 INFO recv client=127.0.0.1:10531 type=reverseRequest index=1 length=90
+2026-06-15 18:32:09.492 INFO send client=127.0.0.1:10531 type=reverseAnswer index=1 length=90
+2026-06-15 18:32:09.492 INFO recv type=reverseAnswer index=1 length=90
+2026-06-15 18:32:09.492 INFO recv client=127.0.0.1:10531 type=reverseRequest index=2 length=57
+2026-06-15 18:32:09.492 INFO send client=127.0.0.1:10531 type=reverseAnswer index=2 length=57
+2026-06-15 18:32:09.492 INFO recv client=127.0.0.1:10531 type=reverseRequest index=3 length=55
+2026-06-15 18:32:09.492 INFO send client=127.0.0.1:10531 type=reverseAnswer index=3 length=55
+2026-06-15 18:32:09.492 INFO send type=reverseRequest index=3 length=55
+2026-06-15 18:32:09.492 INFO closed client=127.0.0.1:10531
+2026-06-15 18:32:09.492 INFO recv type=reverseAnswer index=3 length=55
+2026-06-15 18:32:09.493 INFO wrote reversed output=output_reversed.txt bytes=202

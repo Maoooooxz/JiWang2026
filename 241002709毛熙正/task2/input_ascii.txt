@@ -1,0 +1,2 @@
+UDP transfer sample data. The client can also generate thirty packets automatically.
+This file is optional and is provided for manual input-file testing.

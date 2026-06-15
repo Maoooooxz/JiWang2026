@@ -1,0 +1,832 @@
+2026-06-14 22:42:44.483 INFO server listening host=127.0.0.1 port=9102 loss_rate=0.200 seed=7
+2026-06-14 22:42:45.306 INFO send HELLO attempt=1 student_field=0x5a3c
+2026-06-14 22:42:45.307 INFO recv HELLO client=('127.0.0.1', 54371) student_field=0x5a3c; send HELLO_ACK
+2026-06-14 22:42:45.307 INFO recv HELLO_ACK
+2026-06-14 22:42:45.307 INFO recv DATA client=('127.0.0.1', 54371) seq=0 length=80 accepted
+2026-06-14 22:42:45.307 INFO send DATA seq=1 bytes=81-127 length=47
+2026-06-14 22:42:45.307 INFO send ACK client=('127.0.0.1', 54371) ack=1
+2026-06-14 22:42:45.307 INFO send DATA seq=2 bytes=128-168 length=41
+2026-06-14 22:42:45.307 INFO simulate loss client=('127.0.0.1', 54371) seq=1 length=47
+2026-06-14 22:42:45.307 INFO recv DATA client=('127.0.0.1', 54371) seq=2 expected=1 duplicate_or_out_of_order
+2026-06-14 22:42:45.307 INFO send DATA seq=4 bytes=226-280 length=55
+2026-06-14 22:42:45.307 INFO send ACK client=('127.0.0.1', 54371) ack=1
+2026-06-14 22:42:45.307 INFO simulate loss client=('127.0.0.1', 54371) seq=3 length=57
+2026-06-14 22:42:45.307 INFO send DATA seq=5 bytes=281-334 length=54
+2026-06-14 22:42:45.307 INFO recv DATA client=('127.0.0.1', 54371) seq=4 expected=1 duplicate_or_out_of_order
+2026-06-14 22:42:45.307 INFO send DATA seq=6 bytes=335-382 length=48
+2026-06-14 22:42:45.307 INFO send ACK client=('127.0.0.1', 54371) ack=1
+2026-06-14 22:42:45.307 INFO recv DATA client=('127.0.0.1', 54371) seq=5 expected=1 duplicate_or_out_of_order
+2026-06-14 22:42:45.307 INFO recv ACK seq=0 ack=1 RTT=0.58ms
+2026-06-14 22:42:45.307 INFO send ACK client=('127.0.0.1', 54371) ack=1
+2026-06-14 22:42:45.307 INFO simulate loss client=('127.0.0.1', 54371) seq=6 length=48
+2026-06-14 22:42:45.307 INFO recv duplicate ACK ack=1 base=1
+2026-06-14 22:42:45.307 INFO recv DATA client=('127.0.0.1', 54371) seq=7 expected=1 duplicate_or_out_of_order
+2026-06-14 22:42:45.307 INFO recv duplicate ACK ack=1 base=1
+2026-06-14 22:42:45.307 INFO send ACK client=('127.0.0.1', 54371) ack=1
+2026-06-14 22:42:45.307 INFO recv duplicate ACK ack=1 base=1
+2026-06-14 22:42:45.307 INFO recv duplicate ACK ack=1 base=1
+2026-06-14 22:42:45.485 INFO timeout base_seq=1; retransmit window [1,8)
+2026-06-14 22:42:45.485 INFO retransmit DATA seq=1 bytes=81-127 length=47
+2026-06-14 22:42:45.485 INFO simulate loss client=('127.0.0.1', 54371) seq=1 length=47
+2026-06-14 22:42:45.485 INFO retransmit DATA seq=2 bytes=128-168 length=41
+2026-06-14 22:42:45.485 INFO recv DATA client=('127.0.0.1', 54371) seq=2 expected=1 duplicate_or_out_of_order
+2026-06-14 22:42:45.485 INFO retransmit DATA seq=3 bytes=169-225 length=57
+2026-06-14 22:42:45.485 INFO retransmit DATA seq=4 bytes=226-280 length=55
+2026-06-14 22:42:45.485 INFO send ACK client=('127.0.0.1', 54371) ack=1
+2026-06-14 22:42:45.485 INFO simulate loss client=('127.0.0.1', 54371) seq=3 length=57
+2026-06-14 22:42:45.485 INFO simulate loss client=('127.0.0.1', 54371) seq=4 length=55
+2026-06-14 22:42:45.485 INFO retransmit DATA seq=6 bytes=335-382 length=48
+2026-06-14 22:42:45.485 INFO recv DATA client=('127.0.0.1', 54371) seq=5 expected=1 duplicate_or_out_of_order
+2026-06-14 22:42:45.485 INFO retransmit DATA seq=7 bytes=383-428 length=46
+2026-06-14 22:42:45.485 INFO send ACK client=('127.0.0.1', 54371) ack=1
+2026-06-14 22:42:45.485 INFO recv duplicate ACK ack=1 base=1
+371) seq=6 expected=1 duplicate_or_out_of_order
+2026-06-14 22:42:45.485 INFO send ACK client=('127.0.0.1', 54371) ack=1
+2026-06-14 22:42:45.485 INFO simulate loss client=('127.0.0.1', 54371) seq=7 length=46
+2026-06-14 22:42:45.485 INFO recv duplicate ACK ack=1 base=1
+2026-06-14 22:42:45.610 INFO timeout base_seq=1; retransmit window [1,8)
+2026-06-14 22:42:45.610 INFO retransmit DATA seq=1 bytes=81-127 length=47
+2026-06-14 22:42:45.610 INFO recv DATA client=('127.0.0.1', 54371) seq=1 length=47 accepted
+2026-06-14 22:42:45.610 INFO retransmit DATA seq=2 bytes=128-168 length=41
+2026-06-14 22:42:45.610 INFO recv DATA client=('127.0.0.1', 54371) seq=2 length=41 accepted
+2026-06-14 22:42:45.610 INFO send ACK client=('127.0.0.1', 54371) ack=3
+2026-06-14 22:42:45.610 INFO recv DATA client=('127.0.0.1', 54371) seq=3 length=57 accepted
+2026-06-14 22:42:45.610 INFO retransmit DATA seq=3 bytes=169-225 length=57
+2026-06-14 22:42:45.610 INFO send ACK client=('127.0.0.1', 54371) ack=4
+2026-06-14 22:42:45.610 INFO retransmit DATA seq=4 bytes=226-280 length=55
+2026-06-14 22:42:45.610 INFO recv DATA client=('127.0.0.1', 54371) seq=4 length=55 accepted
+2026-06-14 22:42:45.610 INFO retransmit DATA seq=5 bytes=281-334 length=54
+2026-06-14 22:42:45.610 INFO send ACK client=('127.0.0.1', 54371) ack=5
+2026-06-14 22:42:45.610 INFO recv DATA client=('127.0.0.1', 54371) seq=5 length=54 accepted
+2026-06-14 22:42:45.610 INFO retransmit DATA seq=7 bytes=383-428 length=46
+2026-06-14 22:42:45.611 INFO recv DATA client=('127.0.0.1', 54371) seq=6 length=48 accepted
+2026-06-14 22:42:45.611 INFO recv ACK seq=1 ack=2 RTT=0.75ms
+2026-06-14 22:42:45.611 INFO send ACK client=('127.0.0.1', 54371) ack=7
+2026-06-14 22:42:45.611 INFO send DATA seq=8 bytes=429-502 length=74
+2026-06-14 22:42:45.611 INFO simulate loss client=('127.0.0.1', 54371) seq=7 length=46
+2026-06-14 22:42:45.611 INFO recv DATA client=('127.0.0.1', 54371) seq=8 expected=7 duplicate_or_out_of_order
+2026-06-14 22:42:45.611 INFO recv ACK seq=2 ack=3 RTT=0.70ms
+2026-06-14 22:42:45.611 INFO send ACK client=('127.0.0.1', 54371) ack=7
+2026-06-14 22:42:45.611 INFO send DATA seq=9 bytes=503-547 length=45
+2026-06-14 22:42:45.611 INFO recv DATA client=('127.0.0.1', 54371) seq=9 expected=7 duplicate_or_out_of_order
+2026-06-14 22:42:45.611 INFO recv ACK seq=3 ack=4 RTT=0.67ms
+2026-06-14 22:42:45.611 INFO send ACK client=('127.0.0.1', 54371) ack=7
+2026-06-14 22:42:45.611 INFO send DATA seq=10 bytes=548-624 length=77
+seq=10 length=77
+2026-06-14 22:42:45.611 INFO recv ACK seq=4 ack=5 RTT=0.51ms
+2026-06-14 22:42:45.611 INFO recv ACK seq=5 ack=6 RTT=0.40ms
+2026-06-14 22:42:45.611 INFO send DATA seq=11 bytes=625-691 length=67
+2026-06-14 22:42:45.611 INFO simulate loss client=('127.0.0.1', 54371) seq=11 length=67
+2026-06-14 22:42:45.611 INFO send DATA seq=12 bytes=692-733 length=42
+2026-06-14 22:42:45.611 INFO recv ACK seq=6 ack=7 RTT=0.47ms
+371) seq=12 expected=7 duplicate_or_out_of_order
+2026-06-14 22:42:45.611 INFO send DATA seq=13 bytes=734-774 length=41
+2026-06-14 22:42:45.611 INFO send ACK client=('127.0.0.1', 54371) ack=7
+2026-06-14 22:42:45.611 INFO recv duplicate ACK ack=7 base=7
+2026-06-14 22:42:45.611 INFO recv DATA client=('127.0.0.1', 54371) seq=13 expected=7 duplicate_or_out_of_order
+2026-06-14 22:42:45.611 INFO recv duplicate ACK ack=7 base=7
+2026-06-14 22:42:45.611 INFO recv duplicate ACK ack=7 base=7
+71) ack=7
+2026-06-14 22:42:45.611 INFO recv duplicate ACK ack=7 base=7
+2026-06-14 22:42:45.734 INFO timeout base_seq=7; retransmit window [7,14)
+2026-06-14 22:42:45.734 INFO retransmit DATA seq=7 bytes=383-428 length=46
+2026-06-14 22:42:45.734 INFO retransmit DATA seq=8 bytes=429-502 length=74
+2026-06-14 22:42:45.734 INFO retransmit DATA seq=9 bytes=503-547 length=45
+2026-06-14 22:42:45.734 INFO retransmit DATA seq=10 bytes=548-624 length=77
+2026-06-14 22:42:45.734 INFO simulate loss client=('127.0.0.1', 54371) seq=7 length=46
+2026-06-14 22:42:45.734 INFO retransmit DATA seq=11 bytes=625-691 length=67
+2026-06-14 22:42:45.734 INFO retransmit DATA seq=12 bytes=692-733 length=42
+2026-06-14 22:42:45.734 INFO retransmit DATA seq=13 bytes=734-774 length=41
+2026-06-14 22:42:45.734 INFO recv DATA client=('127.0.0.1', 54371) seq=8 expected=7 duplicate_or_out_of_order
+2026-06-14 22:42:45.734 INFO send ACK client=('127.0.0.1', 54371) ack=7
+2026-06-14 22:42:45.734 INFO recv DATA client=('127.0.0.1', 54371) seq=9 expected=7 duplicate_or_out_of_order
+2026-06-14 22:42:45.734 INFO send ACK client=('127.0.0.1', 54371) ack=7
+2026-06-14 22:42:45.734 INFO recv duplicate ACK ack=7 base=7
+2026-06-14 22:42:45.734 INFO recv DATA client=('127.0.0.1', 54371) seq=10 expected=7 duplicate_or_out_of_order
+2026-06-14 22:42:45.735 INFO recv duplicate ACK ack=7 base=7
+2026-06-14 22:42:45.735 INFO send ACK client=('127.0.0.1', 54371) ack=7
+2026-06-14 22:42:45.735 INFO recv DATA client=('127.0.0.1', 54371) seq=11 expected=7 duplicate_or_out_of_order
+2026-06-14 22:42:45.735 INFO recv duplicate ACK ack=7 base=7
+2026-06-14 22:42:45.735 INFO send ACK client=('127.0.0.1', 54371) ack=7
+2026-06-14 22:42:45.735 INFO simulate loss client=('127.0.0.1', 54371) seq=12 length=42
+2026-06-14 22:42:45.735 INFO simulate loss client=('127.0.0.1', 54371) seq=13 length=41
+2026-06-14 22:42:45.859 INFO timeout base_seq=7; retransmit window [7,14)
+2026-06-14 22:42:45.859 INFO retransmit DATA seq=7 bytes=383-428 length=46
+2026-06-14 22:42:45.859 INFO retransmit DATA seq=8 bytes=429-502 length=74
+2026-06-14 22:42:45.859 INFO recv DATA client=('127.0.0.1', 54371) seq=7 length=46 accepted
+2026-06-14 22:42:45.859 INFO retransmit DATA seq=9 bytes=503-547 length=45
+2026-06-14 22:42:45.859 INFO retransmit DATA seq=10 bytes=548-624 length=77
+2026-06-14 22:42:45.859 INFO send ACK client=('127.0.0.1', 54371) ack=8
+2026-06-14 22:42:45.859 INFO retransmit DATA seq=11 bytes=625-691 length=67
+2026-06-14 22:42:45.859 INFO recv DATA client=('127.0.0.1', 54371) seq=8 length=74 accepted
+2026-06-14 22:42:45.859 INFO retransmit DATA seq=12 bytes=692-733 length=42
+2026-06-14 22:42:45.859 INFO send ACK client=('127.0.0.1', 54371) ack=9
+2026-06-14 22:42:45.859 INFO recv DATA client=('127.0.0.1', 54371) seq=9 length=45 accepted
+2026-06-14 22:42:45.859 INFO send ACK client=('127.0.0.1', 54371) ack=10
+2026-06-14 22:42:45.859 INFO recv ACK seq=7 ack=8 RTT=0.32ms
+2026-06-14 22:42:45.859 INFO recv DATA client=('127.0.0.1', 54371) seq=10 length=77 accepted
+2026-06-14 22:42:45.859 INFO send ACK client=('127.0.0.1', 54371) ack=11
+2026-06-14 22:42:45.859 INFO send DATA seq=14 bytes=775-819 length=45
+2026-06-14 22:42:45.859 INFO recv DATA client=('127.0.0.1', 54371) seq=11 length=67 accepted
+2026-06-14 22:42:45.859 INFO recv ACK seq=8 ack=9 RTT=0.36ms
+2026-06-14 22:42:45.859 INFO send ACK client=('127.0.0.1', 54371) ack=12
+2026-06-14 22:42:45.859 INFO send DATA seq=15 bytes=820-872 length=53
+12 length=42 accepted
+2026-06-14 22:42:45.859 INFO send ACK client=('127.0.0.1', 54371) ack=13
+2026-06-14 22:42:45.859 INFO recv DATA client=('127.0.0.1', 54371) seq=13 length=41 accepted
+2026-06-14 22:42:45.859 INFO send DATA seq=16 bytes=873-926 length=54
+2026-06-14 22:42:45.859 INFO recv ACK seq=10 ack=11 RTT=0.41ms
+2026-06-14 22:42:45.859 INFO send ACK client=('127.0.0.1', 54371) ack=14
+2026-06-14 22:42:45.859 INFO recv DATA client=('127.0.0.1', 54371) seq=14 length=45 accepted
+2026-06-14 22:42:45.859 INFO send DATA seq=17 bytes=927-998 length=72
+2026-06-14 22:42:45.859 INFO send ACK client=('127.0.0.1', 54371) ack=15
+2026-06-14 22:42:45.859 INFO recv DATA client=('127.0.0.1', 54371) seq=15 length=53 accepted
+2026-06-14 22:42:45.859 INFO send DATA seq=18 bytes=999-1076 length=78
+2026-06-14 22:42:45.860 INFO send ACK client=('127.0.0.1', 54371) ack=16
+2026-06-14 22:42:45.860 INFO recv ACK seq=12 ack=13 RTT=0.45ms
+2026-06-14 22:42:45.860 INFO recv DATA client=('127.0.0.1', 54371) seq=16 length=54 accepted
+2026-06-14 22:42:45.860 INFO send ACK client=('127.0.0.1', 54371) ack=17
+2026-06-14 22:42:45.860 INFO recv DATA client=('127.0.0.1', 54371) seq=17 length=72 accepted
+2026-06-14 22:42:45.860 INFO recv ACK seq=13 ack=14 RTT=0.49ms
+2026-06-14 22:42:45.860 INFO send ACK client=('127.0.0.1', 54371) ack=18
+2026-06-14 22:42:45.860 INFO send DATA seq=20 bytes=1118-1192 length=75
+2026-06-14 22:42:45.860 INFO recv DATA client=('127.0.0.1', 54371) seq=18 length=78 accepted
+2026-06-14 22:42:45.860 INFO send ACK client=('127.0.0.1', 54371) ack=19
+2026-06-14 22:42:45.860 INFO recv DATA client=('127.0.0.1', 54371) seq=19 length=41 accepted
+2026-06-14 22:42:45.860 INFO recv ACK seq=15 ack=16 RTT=0.44ms
+2026-06-14 22:42:45.860 INFO send ACK client=('127.0.0.1', 54371) ack=20
+2026-06-14 22:42:45.860 INFO send DATA seq=21 bytes=1193-1244 length=52
+ length=75 accepted
+2026-06-14 22:42:45.860 INFO send ACK client=('127.0.0.1', 54371) ack=21
+2026-06-14 22:42:45.860 INFO recv DATA client=('127.0.0.1', 54371) seq=21 length=52 accepted
+2026-06-14 22:42:45.860 INFO send DATA seq=22 bytes=1245-1318 length=74
+2026-06-14 22:42:45.860 INFO send ACK client=('127.0.0.1', 54371) ack=22
+2026-06-14 22:42:45.860 INFO recv ACK seq=17 ack=18 RTT=0.46ms
+2026-06-14 22:42:45.860 INFO recv DATA client=('127.0.0.1', 54371) seq=22 length=74 accepted
+2026-06-14 22:42:45.860 INFO send DATA seq=23 bytes=1319-1384 length=66
+2026-06-14 22:42:45.860 INFO send ACK client=('127.0.0.1', 54371) ack=23
+2026-06-14 22:42:45.860 INFO recv ACK seq=18 ack=19 RTT=0.45ms
+2026-06-14 22:42:45.860 INFO simulate loss client=('127.0.0.1', 54371) seq=23 length=66
+2026-06-14 22:42:45.860 INFO send DATA seq=24 bytes=1385-1438 length=54
+2026-06-14 22:42:45.860 INFO recv ACK seq=19 ack=20 RTT=0.46ms
+2026-06-14 22:42:45.860 INFO recv DATA client=('127.0.0.1', 54371) seq=24 expected=23 duplicate_or_out_of_order
+2026-06-14 22:42:45.860 INFO send DATA seq=25 bytes=1439-1506 length=68
+2026-06-14 22:42:45.860 INFO recv ACK seq=20 ack=21 RTT=0.41ms
+2026-06-14 22:42:45.860 INFO send ACK client=('127.0.0.1', 54371) ack=23
+2026-06-14 22:42:45.860 INFO send DATA seq=26 bytes=1507-1583 length=77
+2026-06-14 22:42:45.860 INFO recv DATA client=('127.0.0.1', 54371) seq=25 expected=23 duplicate_or_out_of_order
+2026-06-14 22:42:45.860 INFO recv ACK seq=21 ack=22 RTT=0.36ms
+2026-06-14 22:42:45.860 INFO send DATA seq=27 bytes=1584-1640 length=57
+2026-06-14 22:42:45.860 INFO recv ACK seq=22 ack=23 RTT=0.35ms
+) ack=23
+2026-06-14 22:42:45.860 INFO simulate loss client=('127.0.0.1', 54371) seq=26 length=77
+2026-06-14 22:42:45.860 INFO send DATA seq=28 bytes=1641-1680 length=40
+2026-06-14 22:42:45.860 INFO recv DATA client=('127.0.0.1', 54371) seq=27 expected=23 duplicate_or_out_of_order
+2026-06-14 22:42:45.860 INFO recv duplicate ACK ack=23 base=23
+2026-06-14 22:42:45.860 INFO send ACK client=('127.0.0.1', 54371) ack=23
+2026-06-14 22:42:45.860 INFO recv duplicate ACK ack=23 base=23
+2026-06-14 22:42:45.860 INFO simulate loss client=('127.0.0.1', 54371) seq=28 length=40
+2026-06-14 22:42:45.860 INFO recv duplicate ACK ack=23 base=23
+2026-06-14 22:42:45.983 INFO timeout base_seq=23; retransmit window [23,29)
+2026-06-14 22:42:45.983 INFO retransmit DATA seq=23 bytes=1319-1384 length=66
+2026-06-14 22:42:45.983 INFO retransmit DATA seq=24 bytes=1385-1438 length=54
+2026-06-14 22:42:45.983 INFO retransmit DATA seq=25 bytes=1439-1506 length=68
+h=66 accepted
+2026-06-14 22:42:45.983 INFO retransmit DATA seq=26 bytes=1507-1583 length=77
+2026-06-14 22:42:45.983 INFO retransmit DATA seq=27 bytes=1584-1640 length=57
+2026-06-14 22:42:45.983 INFO retransmit DATA seq=28 bytes=1641-1680 length=40
+2026-06-14 22:42:45.983 INFO send ACK client=('127.0.0.1', 54371) ack=24
+2026-06-14 22:42:45.983 INFO recv ACK seq=23 ack=24 RTT=0.37ms
+2026-06-14 22:42:45.983 INFO send DATA seq=29 bytes=1681-1730 length=50
+2026-06-14 22:42:45.983 INFO recv DATA client=('127.0.0.1', 54371) seq=24 length=54 accepted
+2026-06-14 22:42:45.983 INFO send ACK client=('127.0.0.1', 54371) ack=25
+2026-06-14 22:42:45.984 INFO recv DATA client=('127.0.0.1', 54371) seq=25 length=68 accepted
+2026-06-14 22:42:45.984 INFO send ACK client=('127.0.0.1', 54371) ack=26
+2026-06-14 22:42:45.984 INFO recv DATA client=('127.0.0.1', 54371) seq=26 length=77 accepted
+2026-06-14 22:42:45.984 INFO recv ACK seq=26 ack=27 RTT=0.59ms
+2026-06-14 22:42:45.984 INFO send ACK client=('127.0.0.1', 54371) ack=27
+2026-06-14 22:42:45.984 INFO recv DATA client=('127.0.0.1', 54371) seq=27 length=57 accepted
+2026-06-14 22:42:45.984 INFO recv ACK seq=27 ack=28 RTT=0.74ms
+2026-06-14 22:42:45.984 INFO send ACK client=('127.0.0.1', 54371) ack=28
+2026-06-14 22:42:45.984 INFO recv DATA client=('127.0.0.1', 54371) seq=28 length=40 accepted
+2026-06-14 22:42:45.984 INFO send ACK client=('127.0.0.1', 54371) ack=29
+2026-06-14 22:42:45.984 INFO recv ACK seq=28 ack=29 RTT=0.81ms
+2026-06-14 22:42:45.984 INFO recv DATA client=('127.0.0.1', 54371) seq=29 length=50 accepted
+2026-06-14 22:42:45.984 INFO send ACK client=('127.0.0.1', 54371) ack=30
+2026-06-14 22:42:45.984 INFO recv ACK seq=29 ack=30 RTT=0.78ms
+2026-06-14 22:42:45.984 INFO send FIN attempt=1
+2026-06-14 22:42:45.984 INFO recv FIN client=('127.0.0.1', 54371) packets=30 bytes=1730; send FIN_ACK ack=30
+2026-06-14 22:42:45.984 INFO recv FIN_ACK ack=30
+2026-06-14 22:42:45.985 INFO summary packets=30 total_sends=64 retransmissions=34 loss_rate=53.12 max_rtt=0.81 min_rtt=0.32 avg_rtt=0.50 std_rtt=0.14
+2026-06-14 22:44:15.728 INFO server listening host=127.0.0.1 port=9103 loss_rate=0.100 seed=9
+2026-06-14 22:44:16.548 INFO send HELLO attempt=1 student_field=0x5a3c
+2026-06-14 22:44:16.548 INFO recv HELLO_ACK
+2026-06-14 22:44:16.548 INFO recv HELLO client=('127.0.0.1', 55915) student_field=0x5a3c; send HELLO_ACK
+2026-06-14 22:44:16.549 INFO send DATA seq=0 bytes=1-80 length=80
+seq=0 length=80 accepted
+2026-06-14 22:44:16.549 INFO send ACK client=('127.0.0.1', 55915) ack=1
+2026-06-14 22:44:16.549 INFO send DATA seq=1 bytes=81-127 length=47
+2026-06-14 22:44:16.549 INFO recv DATA client=('127.0.0.1', 55915) seq=1 length=47 accepted
+2026-06-14 22:44:16.549 INFO send DATA seq=2 bytes=128-168 length=41
+2026-06-14 22:44:16.549 INFO send ACK client=('127.0.0.1', 55915) ack=2
+2026-06-14 22:44:16.549 INFO recv DATA client=('127.0.0.1', 55915) seq=2 length=41 accepted
+2026-06-14 22:44:16.549 INFO send DATA seq=4 bytes=226-280 length=55
+2026-06-14 22:44:16.549 INFO send DATA seq=5 bytes=281-334 length=54
+2026-06-14 22:44:16.549 INFO send ACK client=('127.0.0.1', 55915) ack=3
+2026-06-14 22:44:16.549 INFO send DATA seq=6 bytes=335-382 length=48
+2026-06-14 22:44:16.549 INFO recv DATA client=('127.0.0.1', 55915) seq=3 length=57 accepted
+2026-06-14 22:44:16.549 INFO send ACK client=('127.0.0.1', 55915) ack=4
+2026-06-14 22:44:16.549 INFO simulate loss client=('127.0.0.1', 55915) seq=4 length=55
+2026-06-14 22:44:16.549 INFO send DATA seq=7 bytes=383-428 length=46
+2026-06-14 22:44:16.549 INFO recv DATA client=('127.0.0.1', 55915) seq=5 expected=4 duplicate_or_out_of_order
+2026-06-14 22:44:16.549 INFO recv ACK seq=1 ack=2 RTT=0.33ms
+2026-06-14 22:44:16.549 INFO send ACK client=('127.0.0.1', 55915) ack=4
+2026-06-14 22:44:16.549 INFO recv DATA client=('127.0.0.1', 55915) seq=6 expected=4 duplicate_or_out_of_order
+2026-06-14 22:44:16.549 INFO send DATA seq=8 bytes=429-502 length=74
+2026-06-14 22:44:16.549 INFO send ACK client=('127.0.0.1', 55915) ack=4
+2026-06-14 22:44:16.549 INFO recv ACK seq=2 ack=3 RTT=0.35ms
+2026-06-14 22:44:16.549 INFO simulate loss client=('127.0.0.1', 55915) seq=7 length=46
+2026-06-14 22:44:16.549 INFO send DATA seq=9 bytes=503-547 length=45
+=8 expected=4 duplicate_or_out_of_order
+2026-06-14 22:44:16.549 INFO recv ACK seq=3 ack=4 RTT=0.37ms
+2026-06-14 22:44:16.549 INFO send ACK client=('127.0.0.1', 55915) ack=4
+2026-06-14 22:44:16.549 INFO recv duplicate ACK ack=4 base=4
+2026-06-14 22:44:16.549 INFO recv DATA client=('127.0.0.1', 55915) seq=9 expected=4 duplicate_or_out_of_order
+2026-06-14 22:44:16.549 INFO recv duplicate ACK ack=4 base=4
+2026-06-14 22:44:16.549 INFO send ACK client=('127.0.0.1', 55915) ack=4
+2026-06-14 22:44:16.549 INFO recv duplicate ACK ack=4 base=4
+2026-06-14 22:44:16.549 INFO recv duplicate ACK ack=4 base=4
+2026-06-14 22:44:16.725 INFO timeout base_seq=4; retransmit window [4,10)
+2026-06-14 22:44:16.725 INFO retransmit DATA seq=4 bytes=226-280 length=55
+2026-06-14 22:44:16.725 INFO retransmit DATA seq=5 bytes=281-334 length=54
+2026-06-14 22:44:16.725 INFO retransmit DATA seq=6 bytes=335-382 length=48
+2026-06-14 22:44:16.725 INFO retransmit DATA seq=7 bytes=383-428 length=46
+2026-06-14 22:44:16.725 INFO simulate loss client=('127.0.0.1', 55915) seq=4 length=55
+2026-06-14 22:44:16.725 INFO retransmit DATA seq=8 bytes=429-502 length=74
+2026-06-14 22:44:16.725 INFO retransmit DATA seq=9 bytes=503-547 length=45
+2026-06-14 22:44:16.725 INFO recv DATA client=('127.0.0.1', 55915) seq=5 expected=4 duplicate_or_out_of_order
+2026-06-14 22:44:16.725 INFO recv duplicate ACK ack=4 base=4
+15) ack=4
+2026-06-14 22:44:16.725 INFO recv DATA client=('127.0.0.1', 55915) seq=6 expected=4 duplicate_or_out_of_order
+2026-06-14 22:44:16.725 INFO send ACK client=('127.0.0.1', 55915) ack=4
+2026-06-14 22:44:16.725 INFO recv DATA client=('127.0.0.1', 55915) seq=7 expected=4 duplicate_or_out_of_order
+2026-06-14 22:44:16.725 INFO recv duplicate ACK ack=4 base=4
+15) ack=4
+2026-06-14 22:44:16.725 INFO recv DATA client=('127.0.0.1', 55915) seq=8 expected=4 duplicate_or_out_of_order
+2026-06-14 22:44:16.725 INFO send ACK client=('127.0.0.1', 55915) ack=4
+2026-06-14 22:44:16.725 INFO recv duplicate ACK ack=4 base=4
+2026-06-14 22:44:16.725 INFO recv DATA client=('127.0.0.1', 55915) seq=9 expected=4 duplicate_or_out_of_order
+2026-06-14 22:44:16.725 INFO send ACK client=('127.0.0.1', 55915) ack=4
+2026-06-14 22:44:16.725 INFO recv duplicate ACK ack=4 base=4
+2026-06-14 22:44:16.725 INFO recv duplicate ACK ack=4 base=4
+2026-06-14 22:44:16.849 INFO timeout base_seq=4; retransmit window [4,10)
+2026-06-14 22:44:16.849 INFO retransmit DATA seq=4 bytes=226-280 length=55
+2026-06-14 22:44:16.849 INFO recv DATA client=('127.0.0.1', 55915) seq=4 length=55 accepted
+2026-06-14 22:44:16.849 INFO retransmit DATA seq=5 bytes=281-334 length=54
+2026-06-14 22:44:16.849 INFO retransmit DATA seq=6 bytes=335-382 length=48
+2026-06-14 22:44:16.849 INFO send ACK client=('127.0.0.1', 55915) ack=5
+2026-06-14 22:44:16.849 INFO recv DATA client=('127.0.0.1', 55915) seq=5 length=54 accepted
+2026-06-14 22:44:16.849 INFO retransmit DATA seq=8 bytes=429-502 length=74
+2026-06-14 22:44:16.849 INFO retransmit DATA seq=9 bytes=503-547 length=45
+2026-06-14 22:44:16.849 INFO recv ACK seq=4 ack=5 RTT=0.34ms
+2026-06-14 22:44:16.849 INFO recv ACK seq=5 ack=6 RTT=0.27ms
+2026-06-14 22:44:16.849 INFO send ACK client=('127.0.0.1', 55915) ack=6
+2026-06-14 22:44:16.849 INFO recv DATA client=('127.0.0.1', 55915) seq=6 length=48 accepted
+2026-06-14 22:44:16.849 INFO recv ACK seq=6 ack=7 RTT=0.41ms
+2026-06-14 22:44:16.849 INFO send ACK client=('127.0.0.1', 55915) ack=7
+2026-06-14 22:44:16.849 INFO recv DATA client=('127.0.0.1', 55915) seq=7 length=46 accepted
+2026-06-14 22:44:16.849 INFO recv ACK seq=7 ack=8 RTT=0.54ms
+2026-06-14 22:44:16.849 INFO send ACK client=('127.0.0.1', 55915) ack=8
+2026-06-14 22:44:16.849 INFO recv DATA client=('127.0.0.1', 55915) seq=8 length=74 accepted
+2026-06-14 22:44:16.849 INFO send ACK client=('127.0.0.1', 55915) ack=9
+2026-06-14 22:44:16.849 INFO recv DATA client=('127.0.0.1', 55915) seq=9 length=45 accepted
+2026-06-14 22:44:16.849 INFO recv ACK seq=8 ack=9 RTT=0.64ms
+2026-06-14 22:44:16.849 INFO send ACK client=('127.0.0.1', 55915) ack=10
+2026-06-14 22:44:16.849 INFO recv ACK seq=9 ack=10 RTT=0.68ms
+2026-06-14 22:44:16.850 INFO recv FIN client=('127.0.0.1', 55915) packets=10 bytes=547; send FIN_ACK ack=10
+2026-06-14 22:44:16.850 INFO send FIN attempt=1
+2026-06-14 22:44:16.850 INFO recv FIN_ACK ack=10
+2026-06-14 22:44:19.111 INFO summary packets=10 total_sends=22 retransmissions=12 loss_rate=54.55 max_rtt=0.68 min_rtt=0.27 avg_rtt=0.43 std_rtt=0.13 stats_backend=pandas
+2026-06-15 16:11:17.708 INFO server listening host=127.0.0.1 port=9202 loss_rate=0.100 seed=11
+2026-06-15 16:11:18.520 INFO send HELLO attempt=1 student_field=0x50a9
+2026-06-15 16:11:18.520 INFO recv HELLO client=('127.0.0.1', 64726) student_field=0x50a9; send HELLO_ACK
+2026-06-15 16:11:18.520 INFO send DATA seq=0 bytes=1-80 length=80
+2026-06-15 16:11:18.520 INFO recv DATA client=('127.0.0.1', 64726) seq=0 length=80 accepted
+2026-06-15 16:11:18.520 INFO send DATA seq=1 bytes=81-127 length=47
+2026-06-15 16:11:18.520 INFO send ACK client=('127.0.0.1', 64726) ack=1
+2026-06-15 16:11:18.520 INFO send DATA seq=2 bytes=128-168 length=41
+=1 length=47 accepted
+2026-06-15 16:11:18.520 INFO send DATA seq=3 bytes=169-225 length=57
+2
+2026-06-15 16:11:18.520 INFO recv DATA client=('127.0.0.1', 64726) seq=2 length=41 accepted
+2026-06-15 16:11:18.520 INFO send DATA seq=4 bytes=226-280 length=55
+2026-06-15 16:11:18.520 INFO send ACK client=('127.0.0.1', 64726) ack=3
+2026-06-15 16:11:18.520 INFO send DATA seq=5 bytes=281-334 length=54
+2026-06-15 16:11:18.520 INFO recv DATA client=('127.0.0.1', 64726) seq=3 length=57 accepted
+2026-06-15 16:11:18.520 INFO recv ACK seq=0 ack=1 RTT=0.33ms
+2026-06-15 16:11:18.520 INFO send ACK client=('127.0.0.1', 64726) ack=4
+2026-06-15 16:11:18.520 INFO recv ACK seq=1 ack=2 RTT=0.30ms
+2026-06-15 16:11:18.520 INFO recv DATA client=('127.0.0.1', 64726) seq=4 length=55 accepted
+2026-06-15 16:11:18.520 INFO recv ACK seq=2 ack=3 RTT=0.27ms
+2026-06-15 16:11:18.520 INFO send ACK client=('127.0.0.1', 64726) ack=5
+2026-06-15 16:11:18.520 INFO recv DATA client=('127.0.0.1', 64726) seq=5 length=54 accepted
+2026-06-15 16:11:18.520 INFO recv ACK seq=4 ack=5 RTT=0.25ms
+2026-06-15 16:11:18.520 INFO send ACK client=('127.0.0.1', 64726) ack=6
+2026-06-15 16:11:18.520 INFO recv ACK seq=5 ack=6 RTT=0.23ms
+2026-06-15 16:11:18.520 INFO recv FIN client=('127.0.0.1', 64726) packets=6 bytes=334; send FIN_ACK ack=6
+2026-06-15 16:11:18.520 INFO recv FIN_ACK ack=6
+2026-06-15 16:11:20.912 INFO summary packets=6 total_sends=6 retransmissions=0 loss_rate=0.00 max_rtt=0.33 min_rtt=0.23 avg_rtt=0.27 std_rtt=0.03 stats_backend=pandas
+2026-06-15 18:39:16.256 INFO server listening host=0.0.0.0 port=9002 loss_rate=0.300 seed=7
+2026-06-15 18:39:37.582 INFO send HELLO attempt=1 student_field=0x50a9
+2026-06-15 18:39:37.583 INFO recv HELLO_ACK
+2026-06-15 18:39:37.583 INFO recv HELLO client=('127.0.0.1', 61641) student_field=0x50a9; send HELLO_ACK
+2026-06-15 18:39:37.583 INFO send DATA seq=0 bytes=1-80 length=80
+2026-06-15 18:39:37.583 INFO recv DATA client=('127.0.0.1', 61641) seq=0 length=80 accepted
+2026-06-15 18:39:37.583 INFO send DATA seq=1 bytes=81-127 length=47
+2026-06-15 18:39:37.583 INFO send ACK client=('127.0.0.1', 61641) ack=1
+2026-06-15 18:39:37.583 INFO simulate loss client=('127.0.0.1', 61641) seq=1 length=47
+2026-06-15 18:39:37.583 INFO recv DATA client=('127.0.0.1', 61641) seq=2 expected=1 duplicate_or_out_of_order
+2026-06-15 18:39:37.583 INFO send DATA seq=2 bytes=128-168 length=41
+2026-06-15 18:39:37.583 INFO send ACK client=('127.0.0.1', 61641) ack=1
+2026-06-15 18:39:37.583 INFO simulate loss client=('127.0.0.1', 61641) seq=3 length=57
+2026-06-15 18:39:37.583 INFO send DATA seq=3 bytes=169-225 length=57
+2026-06-15 18:39:37.583 INFO recv DATA client=('127.0.0.1', 61641) seq=4 expected=1 duplicate_or_out_of_order
+2026-06-15 18:39:37.583 INFO send DATA seq=4 bytes=226-280 length=55
+2026-06-15 18:39:37.583 INFO send ACK client=('127.0.0.1', 61641) ack=1
+2026-06-15 18:39:37.583 INFO recv DATA client=('127.0.0.1', 61641) seq=5 expected=1 duplicate_or_out_of_order
+2026-06-15 18:39:37.583 INFO send DATA seq=5 bytes=281-334 length=54
+2026-06-15 18:39:37.583 INFO send ACK client=('127.0.0.1', 61641) ack=1
+2026-06-15 18:39:37.583 INFO simulate loss client=('127.0.0.1', 61641) seq=6 length=48
+2026-06-15 18:39:37.583 INFO send DATA seq=6 bytes=335-382 length=48
+2026-06-15 18:39:37.583 INFO recv ACK seq=0 ack=1 RTT=1.02ms
+2026-06-15 18:39:37.583 INFO recv DATA client=('127.0.0.1', 61641) seq=7 expected=1 duplicate_or_out_of_order
+2026-06-15 18:39:37.583 INFO send DATA seq=7 bytes=383-428 length=46
+2026-06-15 18:39:37.583 INFO send ACK client=('127.0.0.1', 61641) ack=1
+2026-06-15 18:39:37.585 INFO recv duplicate ACK ack=1 base=1
+2026-06-15 18:39:37.585 INFO recv duplicate ACK ack=1 base=1
+2026-06-15 18:39:37.585 INFO recv duplicate ACK ack=1 base=1
+2026-06-15 18:39:37.886 INFO timeout base_seq=1; retransmit window [1,8)
+2026-06-15 18:39:37.886 INFO simulate loss client=('127.0.0.1', 61641) seq=1 length=47
+2026-06-15 18:39:37.886 INFO retransmit DATA seq=1 bytes=81-127 length=47
+2026-06-15 18:39:37.887 INFO recv DATA client=('127.0.0.1', 61641) seq=2 expected=1 duplicate_or_out_of_order
+2026-06-15 18:39:37.887 INFO send ACK client=('127.0.0.1', 61641) ack=1
+2026-06-15 18:39:37.887 INFO simulate loss client=('127.0.0.1', 61641) seq=3 length=57
+2026-06-15 18:39:37.887 INFO retransmit DATA seq=3 bytes=169-225 length=57
+2026-06-15 18:39:37.887 INFO simulate loss client=('127.0.0.1', 61641) seq=4 length=55
+2026-06-15 18:39:37.887 INFO retransmit DATA seq=4 bytes=226-280 length=55
+2026-06-15 18:39:37.887 INFO recv DATA client=('127.0.0.1', 61641) seq=5 expected=1 duplicate_or_out_of_order
+2026-06-15 18:39:37.887 INFO retransmit DATA seq=5 bytes=281-334 length=54
+2026-06-15 18:39:37.887 INFO send ACK client=('127.0.0.1', 61641) ack=1
+2026-06-15 18:39:37.887 INFO recv DATA client=('127.0.0.1', 61641) seq=6 expected=1 duplicate_or_out_of_order
+2026-06-15 18:39:37.888 INFO retransmit DATA seq=6 bytes=335-382 length=48
+2026-06-15 18:39:37.888 INFO send ACK client=('127.0.0.1', 61641) ack=1
+2026-06-15 18:39:37.888 INFO simulate loss client=('127.0.0.1', 61641) seq=7 length=46
+2026-06-15 18:39:37.888 INFO retransmit DATA seq=7 bytes=383-428 length=46
+2026-06-15 18:39:37.888 INFO recv duplicate ACK ack=1 base=1
+2026-06-15 18:39:37.888 INFO recv duplicate ACK ack=1 base=1
+2026-06-15 18:39:37.888 INFO recv duplicate ACK ack=1 base=1
+2026-06-15 18:39:38.198 INFO timeout base_seq=1; retransmit window [1,8)
+2026-06-15 18:39:38.198 INFO retransmit DATA seq=1 bytes=81-127 length=47
+1 length=47
+2026-06-15 18:39:38.198 INFO recv DATA client=('127.0.0.1', 61641) seq=2 expected=1 duplicate_or_out_of_order
+2026-06-15 18:39:38.199 INFO send ACK client=('127.0.0.1', 61641) ack=1
+2026-06-15 18:39:38.199 INFO retransmit DATA seq=3 bytes=169-225 length=57
+2026-06-15 18:39:38.199 INFO recv DATA client=('127.0.0.1', 61641) seq=3 expected=1 duplicate_or_out_of_order
+2026-06-15 18:39:38.199 INFO send ACK client=('127.0.0.1', 61641) ack=1
+2026-06-15 18:39:38.199 INFO retransmit DATA seq=4 bytes=226-280 length=55
+2026-06-15 18:39:38.199 INFO recv DATA client=('127.0.0.1', 61641) seq=4 expected=1 duplicate_or_out_of_order
+2026-06-15 18:39:38.199 INFO send ACK client=('127.0.0.1', 61641) ack=1
+2026-06-15 18:39:38.199 INFO recv DATA client=('127.0.0.1', 61641) seq=5 expected=1 duplicate_or_out_of_order
+2026-06-15 18:39:38.199 INFO retransmit DATA seq=5 bytes=281-334 length=54
+2026-06-15 18:39:38.199 INFO send ACK client=('127.0.0.1', 61641) ack=1
+2026-06-15 18:39:38.199 INFO recv DATA client=('127.0.0.1', 61641) seq=6 expected=1 duplicate_or_out_of_order
+2026-06-15 18:39:38.199 INFO retransmit DATA seq=6 bytes=335-382 length=48
+2026-06-15 18:39:38.199 INFO send ACK client=('127.0.0.1', 61641) ack=1
+2026-06-15 18:39:38.199 INFO simulate loss client=('127.0.0.1', 61641) seq=7 length=46
+2026-06-15 18:39:38.199 INFO retransmit DATA seq=7 bytes=383-428 length=46
+2026-06-15 18:39:38.199 INFO recv duplicate ACK ack=1 base=1
+2026-06-15 18:39:38.199 INFO recv duplicate ACK ack=1 base=1
+2026-06-15 18:39:38.199 INFO recv duplicate ACK ack=1 base=1
+2026-06-15 18:39:38.199 INFO recv duplicate ACK ack=1 base=1
+2026-06-15 18:39:38.199 INFO recv duplicate ACK ack=1 base=1
+2026-06-15 18:39:38.511 INFO timeout base_seq=1; retransmit window [1,8)
+2026-06-15 18:39:38.511 INFO retransmit DATA seq=1 bytes=81-127 length=47
+2026-06-15 18:39:38.511 INFO recv DATA client=('127.0.0.1', 61641) seq=1 length=47 accepted
+2026-06-15 18:39:38.511 INFO retransmit DATA seq=2 bytes=128-168 length=41
+2026-06-15 18:39:38.511 INFO send ACK client=('127.0.0.1', 61641) ack=2
+2026-06-15 18:39:38.511 INFO simulate loss client=('127.0.0.1', 61641) seq=2 length=41
+2026-06-15 18:39:38.511 INFO simulate loss client=('127.0.0.1', 61641) seq=3 length=57
+2026-06-15 18:39:38.511 INFO retransmit DATA seq=3 bytes=169-225 length=57
+2026-06-15 18:39:38.511 INFO simulate loss client=('127.0.0.1', 61641) seq=4 length=55
+2026-06-15 18:39:38.512 INFO retransmit DATA seq=4 bytes=226-280 length=55
+2026-06-15 18:39:38.512 INFO recv DATA client=('127.0.0.1', 61641) seq=5 expected=2 duplicate_or_out_of_order
+2026-06-15 18:39:38.512 INFO send ACK client=('127.0.0.1', 61641) ack=2
+2026-06-15 18:39:38.512 INFO retransmit DATA seq=5 bytes=281-334 length=54
+2026-06-15 18:39:38.512 INFO recv DATA client=('127.0.0.1', 61641) seq=6 expected=2 duplicate_or_out_of_order
+2026-06-15 18:39:38.512 INFO retransmit DATA seq=6 bytes=335-382 length=48
+2026-06-15 18:39:38.512 INFO simulate loss client=('127.0.0.1', 61641) seq=7 length=46
+2026-06-15 18:39:38.512 INFO retransmit DATA seq=7 bytes=383-428 length=46
+2026-06-15 18:39:38.512 INFO recv ACK seq=1 ack=2 RTT=1.38ms
+2026-06-15 18:39:38.512 INFO recv DATA client=('127.0.0.1', 61641) seq=8 expected=2 duplicate_or_out_of_order
+2026-06-15 18:39:38.512 INFO send DATA seq=8 bytes=429-502 length=74
+2026-06-15 18:39:38.513 INFO recv duplicate ACK ack=2 base=2
+2026-06-15 18:39:38.513 INFO send ACK client=('127.0.0.1', 61641) ack=2
+2026-06-15 18:39:38.513 INFO recv duplicate ACK ack=2 base=2
+2026-06-15 18:39:38.513 INFO recv duplicate ACK ack=2 base=2
+2026-06-15 18:39:38.821 INFO timeout base_seq=2; retransmit window [2,9)
+2026-06-15 18:39:38.821 INFO recv DATA client=('127.0.0.1', 61641) seq=2 length=41 accepted
+2026-06-15 18:39:38.821 INFO retransmit DATA seq=2 bytes=128-168 length=41
+2026-06-15 18:39:38.821 INFO send ACK client=('127.0.0.1', 61641) ack=3
+2026-06-15 18:39:38.821 INFO recv DATA client=('127.0.0.1', 61641) seq=3 length=57 accepted
+2026-06-15 18:39:38.821 INFO send ACK client=('127.0.0.1', 61641) ack=4
+2026-06-15 18:39:38.821 INFO retransmit DATA seq=3 bytes=169-225 length=57
+2026-06-15 18:39:38.822 INFO recv DATA client=('127.0.0.1', 61641) seq=4 length=55 accepted
+2026-06-15 18:39:38.822 INFO send ACK client=('127.0.0.1', 61641) ack=5
+2026-06-15 18:39:38.822 INFO retransmit DATA seq=4 bytes=226-280 length=55
+2026-06-15 18:39:38.822 INFO simulate loss client=('127.0.0.1', 61641) seq=5 length=54
+2026-06-15 18:39:38.822 INFO retransmit DATA seq=5 bytes=281-334 length=54
+2026-06-15 18:39:38.822 INFO simulate loss client=('127.0.0.1', 61641) seq=6 length=48
+2026-06-15 18:39:38.822 INFO retransmit DATA seq=6 bytes=335-382 length=48
+2026-06-15 18:39:38.822 INFO simulate loss client=('127.0.0.1', 61641) seq=7 length=46
+2026-06-15 18:39:38.822 INFO retransmit DATA seq=7 bytes=383-428 length=46
+2026-06-15 18:39:38.822 INFO recv DATA client=('127.0.0.1', 61641) seq=8 expected=5 duplicate_or_out_of_order
+2026-06-15 18:39:38.822 INFO retransmit DATA seq=8 bytes=429-502 length=74
+2026-06-15 18:39:38.822 INFO send ACK client=('127.0.0.1', 61641) ack=5
+2026-06-15 18:39:38.822 INFO recv ACK seq=2 ack=3 RTT=1.29ms
+2026-06-15 18:39:38.822 INFO recv DATA client=('127.0.0.1', 61641) seq=9 expected=5 duplicate_or_out_of_order
+2026-06-15 18:39:38.822 INFO send DATA seq=9 bytes=503-547 length=45
+2026-06-15 18:39:38.822 INFO send ACK client=('127.0.0.1', 61641) ack=5
+2026-06-15 18:39:38.822 INFO recv ACK seq=3 ack=4 RTT=1.21ms
+2026-06-15 18:39:38.822 INFO recv DATA client=('127.0.0.1', 61641) seq=10 expected=5 duplicate_or_out_of_order
+2026-06-15 18:39:38.822 INFO send ACK client=('127.0.0.1', 61641) ack=5
+2026-06-15 18:39:38.823 INFO recv ACK seq=4 ack=5 RTT=1.24ms
+2026-06-15 18:39:38.823 INFO recv duplicate ACK ack=5 base=5
+2026-06-15 18:39:38.823 INFO recv duplicate ACK ack=5 base=5
+2026-06-15 18:39:38.823 INFO recv duplicate ACK ack=5 base=5
+2026-06-15 18:39:39.130 INFO timeout base_seq=5; retransmit window [5,11)
+2026-06-15 18:39:39.130 INFO retransmit DATA seq=5 bytes=281-334 length=54
+2026-06-15 18:39:39.130 INFO recv DATA client=('127.0.0.1', 61641) seq=5 length=54 accepted
+2026-06-15 18:39:39.130 INFO send ACK client=('127.0.0.1', 61641) ack=6
+2026-06-15 18:39:39.130 INFO retransmit DATA seq=6 bytes=335-382 length=48
+2026-06-15 18:39:39.130 INFO recv DATA client=('127.0.0.1', 61641) seq=6 length=48 accepted
+2026-06-15 18:39:39.130 INFO send ACK client=('127.0.0.1', 61641) ack=7
+2026-06-15 18:39:39.131 INFO simulate loss client=('127.0.0.1', 61641) seq=7 length=46
+2026-06-15 18:39:39.131 INFO retransmit DATA seq=7 bytes=383-428 length=46
+2026-06-15 18:39:39.131 INFO recv DATA client=('127.0.0.1', 61641) seq=8 expected=7 duplicate_or_out_of_order
+2026-06-15 18:39:39.131 INFO send ACK client=('127.0.0.1', 61641) ack=7
+2026-06-15 18:39:39.131 INFO retransmit DATA seq=8 bytes=429-502 length=74
+2026-06-15 18:39:39.131 INFO recv DATA client=('127.0.0.1', 61641) seq=9 expected=7 duplicate_or_out_of_order
+2026-06-15 18:39:39.131 INFO retransmit DATA seq=9 bytes=503-547 length=45
+2026-06-15 18:39:39.131 INFO send ACK client=('127.0.0.1', 61641) ack=7
+2026-06-15 18:39:39.131 INFO simulate loss client=('127.0.0.1', 61641) seq=10 length=77
+2026-06-15 18:39:39.131 INFO retransmit DATA seq=10 bytes=548-624 length=77
+2026-06-15 18:39:39.131 INFO recv ACK seq=5 ack=6 RTT=1.30ms
+2026-06-15 18:39:39.131 INFO recv DATA client=('127.0.0.1', 61641) seq=11 expected=7 duplicate_or_out_of_order
+2026-06-15 18:39:39.131 INFO send DATA seq=11 bytes=625-691 length=67
+2026-06-15 18:39:39.131 INFO send ACK client=('127.0.0.1', 61641) ack=7
+2026-06-15 18:39:39.131 INFO recv DATA client=('127.0.0.1', 61641) seq=12 expected=7 duplicate_or_out_of_order
+2026-06-15 18:39:39.131 INFO send DATA seq=12 bytes=692-733 length=42
+2026-06-15 18:39:39.131 INFO send ACK client=('127.0.0.1', 61641) ack=7
+2026-06-15 18:39:39.133 INFO recv ACK seq=6 ack=7 RTT=1.35ms
+2026-06-15 18:39:39.133 INFO recv DATA client=('127.0.0.1', 61641) seq=13 expected=7 duplicate_or_out_of_order
+2026-06-15 18:39:39.133 INFO send DATA seq=13 bytes=734-774 length=41
+2026-06-15 18:39:39.133 INFO send ACK client=('127.0.0.1', 61641) ack=7
+2026-06-15 18:39:39.133 INFO recv duplicate ACK ack=7 base=7
+2026-06-15 18:39:39.133 INFO recv duplicate ACK ack=7 base=7
+2026-06-15 18:39:39.133 INFO recv duplicate ACK ack=7 base=7
+2026-06-15 18:39:39.133 INFO recv duplicate ACK ack=7 base=7
+2026-06-15 18:39:39.133 INFO recv duplicate ACK ack=7 base=7
+2026-06-15 18:39:39.438 INFO timeout base_seq=7; retransmit window [7,14)
+2026-06-15 18:39:39.438 INFO retransmit DATA seq=7 bytes=383-428 length=46
+2026-06-15 18:39:39.438 INFO recv DATA client=('127.0.0.1', 61641) seq=7 length=46 accepted
+2026-06-15 18:39:39.439 INFO send ACK client=('127.0.0.1', 61641) ack=8
+4
+2026-06-15 18:39:39.439 INFO simulate loss client=('127.0.0.1', 61641) seq=8 length=74
+2026-06-15 18:39:39.439 INFO retransmit DATA seq=9 bytes=503-547 length=45
+2026-06-15 18:39:39.439 INFO recv DATA client=('127.0.0.1', 61641) seq=9 expected=8 duplicate_or_out_of_order
+2026-06-15 18:39:39.439 INFO send ACK client=('127.0.0.1', 61641) ack=8
+2026-06-15 18:39:39.439 INFO retransmit DATA seq=10 bytes=548-624 length=77
+2026-06-15 18:39:39.439 INFO simulate loss client=('127.0.0.1', 61641) seq=10 length=77
+2026-06-15 18:39:39.439 INFO recv DATA client=('127.0.0.1', 61641) seq=11 expected=8 duplicate_or_out_of_order
+2026-06-15 18:39:39.439 INFO send ACK client=('127.0.0.1', 61641) ack=8
+2026-06-15 18:39:39.439 INFO retransmit DATA seq=11 bytes=625-691 length=67
+2026-06-15 18:39:39.439 INFO recv DATA client=('127.0.0.1', 61641) seq=12 expected=8 duplicate_or_out_of_order
+2026-06-15 18:39:39.439 INFO retransmit DATA seq=12 bytes=692-733 length=42
+2026-06-15 18:39:39.439 INFO send ACK client=('127.0.0.1', 61641) ack=8
+2026-06-15 18:39:39.439 INFO simulate loss client=('127.0.0.1', 61641) seq=13 length=41
+2026-06-15 18:39:39.439 INFO retransmit DATA seq=13 bytes=734-774 length=41
+2026-06-15 18:39:39.440 INFO recv ACK seq=7 ack=8 RTT=1.42ms
+2026-06-15 18:39:39.440 INFO recv DATA client=('127.0.0.1', 61641) seq=14 expected=8 duplicate_or_out_of_order
+2026-06-15 18:39:39.440 INFO send DATA seq=14 bytes=775-819 length=45
+2026-06-15 18:39:39.440 INFO recv duplicate ACK ack=8 base=8
+2026-06-15 18:39:39.440 INFO send ACK client=('127.0.0.1', 61641) ack=8
+2026-06-15 18:39:39.440 INFO recv duplicate ACK ack=8 base=8
+2026-06-15 18:39:39.440 INFO recv duplicate ACK ack=8 base=8
+2026-06-15 18:39:39.440 INFO recv duplicate ACK ack=8 base=8
+2026-06-15 18:39:39.749 INFO timeout base_seq=8; retransmit window [8,15)
+2026-06-15 18:39:39.749 INFO simulate loss client=('127.0.0.1', 61641) seq=8 length=74
+2026-06-15 18:39:39.749 INFO retransmit DATA seq=9 bytes=503-547 length=45
+2026-06-15 18:39:39.749 INFO recv DATA client=('127.0.0.1', 61641) seq=9 expected=8 duplicate_or_out_of_order
+2026-06-15 18:39:39.749 INFO send ACK client=('127.0.0.1', 61641) ack=8
+2026-06-15 18:39:39.749 INFO retransmit DATA seq=10 bytes=548-624 length=77
+2026-06-15 18:39:39.749 INFO recv DATA client=('127.0.0.1', 61641) seq=10 expected=8 duplicate_or_out_of_order
+2026-06-15 18:39:39.749 INFO send ACK client=('127.0.0.1', 61641) ack=8
+2026-06-15 18:39:39.749 INFO recv DATA client=('127.0.0.1', 61641) seq=11 expected=8 duplicate_or_out_of_order
+2026-06-15 18:39:39.750 INFO send ACK client=('127.0.0.1', 61641) ack=8
+2026-06-15 18:39:39.749 INFO retransmit DATA seq=11 bytes=625-691 length=67
+2026-06-15 18:39:39.750 INFO recv DATA client=('127.0.0.1', 61641) seq=12 expected=8 duplicate_or_out_of_order
+2026-06-15 18:39:39.750 INFO retransmit DATA seq=12 bytes=692-733 length=42
+2026-06-15 18:39:39.750 INFO send ACK client=('127.0.0.1', 61641) ack=8
+2026-06-15 18:39:39.750 INFO retransmit DATA seq=13 bytes=734-774 length=41
+ected=8 duplicate_or_out_of_order
+2026-06-15 18:39:39.750 INFO send ACK client=('127.0.0.1', 61641) ack=8
+2026-06-15 18:39:39.750 INFO recv DATA client=('127.0.0.1', 61641) seq=14 expected=8 duplicate_or_out_of_order
+2026-06-15 18:39:39.750 INFO send ACK client=('127.0.0.1', 61641) ack=8
+2026-06-15 18:39:39.750 INFO retransmit DATA seq=14 bytes=775-819 length=45
+2026-06-15 18:39:39.750 INFO recv duplicate ACK ack=8 base=8
+2026-06-15 18:39:39.750 INFO recv duplicate ACK ack=8 base=8
+2026-06-15 18:39:39.750 INFO recv duplicate ACK ack=8 base=8
+2026-06-15 18:39:39.750 INFO recv duplicate ACK ack=8 base=8
+2026-06-15 18:39:39.750 INFO recv duplicate ACK ack=8 base=8
+2026-06-15 18:39:39.750 INFO recv duplicate ACK ack=8 base=8
+2026-06-15 18:39:40.060 INFO timeout base_seq=8; retransmit window [8,15)
+2026-06-15 18:39:40.060 INFO retransmit DATA seq=8 bytes=429-502 length=74
+2026-06-15 18:39:40.060 INFO recv DATA client=('127.0.0.1', 61641) seq=8 length=74 accepted
+2026-06-15 18:39:40.060 INFO send ACK client=('127.0.0.1', 61641) ack=9
+2026-06-15 18:39:40.060 INFO recv DATA client=('127.0.0.1', 61641) seq=9 length=45 accepted
+2026-06-15 18:39:40.060 INFO send ACK client=('127.0.0.1', 61641) ack=10
+2026-06-15 18:39:40.060 INFO recv DATA client=('127.0.0.1', 61641) seq=10 length=77 accepted
+2026-06-15 18:39:40.060 INFO retransmit DATA seq=10 bytes=548-624 length=77
+2026-06-15 18:39:40.060 INFO send ACK client=('127.0.0.1', 61641) ack=11
+2026-06-15 18:39:40.060 INFO retransmit DATA seq=11 bytes=625-691 length=67
+2026-06-15 18:39:40.060 INFO recv DATA client=('127.0.0.1', 61641) seq=11 length=67 accepted
+2026-06-15 18:39:40.061 INFO retransmit DATA seq=12 bytes=692-733 length=42
+2026-06-15 18:39:40.061 INFO send ACK client=('127.0.0.1', 61641) ack=12
+2026-06-15 18:39:40.061 INFO recv DATA client=('127.0.0.1', 61641) seq=12 length=42 accepted
+2026-06-15 18:39:40.061 INFO send ACK client=('127.0.0.1', 61641) ack=13
+2026-06-15 18:39:40.061 INFO retransmit DATA seq=13 bytes=734-774 length=41
+2026-06-15 18:39:40.061 INFO recv DATA client=('127.0.0.1', 61641) seq=13 length=41 accepted
+2026-06-15 18:39:40.061 INFO send ACK client=('127.0.0.1', 61641) ack=14
+2026-06-15 18:39:40.061 INFO recv DATA client=('127.0.0.1', 61641) seq=14 length=45 accepted
+2026-06-15 18:39:40.061 INFO retransmit DATA seq=14 bytes=775-819 length=45
+2026-06-15 18:39:40.061 INFO recv ACK seq=8 ack=9 RTT=1.06ms
+2026-06-15 18:39:40.061 INFO simulate loss client=('127.0.0.1', 61641) seq=15 length=53
+2026-06-15 18:39:40.061 INFO send DATA seq=15 bytes=820-872 length=53
+2026-06-15 18:39:40.061 INFO recv ACK seq=9 ack=10 RTT=1.02ms
+2026-06-15 18:39:40.061 INFO send DATA seq=16 bytes=873-926 length=54
+16 expected=15 duplicate_or_out_of_order
+2026-06-15 18:39:40.061 INFO send ACK client=('127.0.0.1', 61641) ack=15
+2026-06-15 18:39:40.061 INFO recv ACK seq=10 ack=11 RTT=1.10ms
+2026-06-15 18:39:40.062 INFO recv DATA client=('127.0.0.1', 61641) seq=17 expected=15 duplicate_or_out_of_order
+2026-06-15 18:39:40.062 INFO send DATA seq=17 bytes=927-998 length=72
+2026-06-15 18:39:40.062 INFO send ACK client=('127.0.0.1', 61641) ack=15
+2026-06-15 18:39:40.062 INFO recv ACK seq=11 ack=12 RTT=1.36ms
+2026-06-15 18:39:40.062 INFO send DATA seq=18 bytes=999-1076 length=78
+8 expected=15 duplicate_or_out_of_order
+2026-06-15 18:39:40.062 INFO send ACK client=('127.0.0.1', 61641) ack=15
+2026-06-15 18:39:40.062 INFO recv ACK seq=12 ack=13 RTT=1.51ms
+2026-06-15 18:39:40.062 INFO recv DATA client=('127.0.0.1', 61641) seq=19 expected=15 duplicate_or_out_of_order
+2026-06-15 18:39:40.062 INFO send ACK client=('127.0.0.1', 61641) ack=15
+2026-06-15 18:39:40.062 INFO send DATA seq=19 bytes=1077-1117 length=41
+2026-06-15 18:39:40.062 INFO recv ACK seq=13 ack=14 RTT=1.66ms
+2026-06-15 18:39:40.062 INFO recv ACK seq=14 ack=15 RTT=1.65ms
+2026-06-15 18:39:40.063 INFO simulate loss client=('127.0.0.1', 61641) seq=20 length=75
+2026-06-15 18:39:40.063 INFO send DATA seq=20 bytes=1118-1192 length=75
+2026-06-15 18:39:40.063 INFO recv duplicate ACK ack=15 base=15
+2026-06-15 18:39:40.063 INFO recv duplicate ACK ack=15 base=15
+2026-06-15 18:39:40.063 INFO recv duplicate ACK ack=15 base=15
+2026-06-15 18:39:40.063 INFO recv duplicate ACK ack=15 base=15
+2026-06-15 18:39:40.371 INFO timeout base_seq=15; retransmit window [15,21)
+2026-06-15 18:39:40.371 INFO recv DATA client=('127.0.0.1', 61641) seq=15 length=53 accepted
+2026-06-15 18:39:40.371 INFO retransmit DATA seq=15 bytes=820-872 length=53
+2026-06-15 18:39:40.371 INFO send ACK client=('127.0.0.1', 61641) ack=16
+2026-06-15 18:39:40.371 INFO recv DATA client=('127.0.0.1', 61641) seq=16 length=54 accepted
+2026-06-15 18:39:40.371 INFO send ACK client=('127.0.0.1', 61641) ack=17
+2026-06-15 18:39:40.371 INFO retransmit DATA seq=16 bytes=873-926 length=54
+2026-06-15 18:39:40.371 INFO simulate loss client=('127.0.0.1', 61641) seq=17 length=72
+2026-06-15 18:39:40.371 INFO retransmit DATA seq=17 bytes=927-998 length=72
+2026-06-15 18:39:40.371 INFO recv DATA client=('127.0.0.1', 61641) seq=18 expected=17 duplicate_or_out_of_order
+2026-06-15 18:39:40.372 INFO send ACK client=('127.0.0.1', 61641) ack=17
+2026-06-15 18:39:40.372 INFO retransmit DATA seq=18 bytes=999-1076 length=78
+2026-06-15 18:39:40.372 INFO simulate loss client=('127.0.0.1', 61641) seq=19 length=41
+2026-06-15 18:39:40.372 INFO simulate loss client=('127.0.0.1', 61641) seq=20 length=75
+2026-06-15 18:39:40.372 INFO retransmit DATA seq=20 bytes=1118-1192 length=75
+2026-06-15 18:39:40.372 INFO recv ACK seq=15 ack=16 RTT=1.13ms
+2026-06-15 18:39:40.372 INFO simulate loss client=('127.0.0.1', 61641) seq=21 length=52
+2026-06-15 18:39:40.372 INFO send DATA seq=21 bytes=1193-1244 length=52
+2026-06-15 18:39:40.372 INFO recv ACK seq=16 ack=17 RTT=1.07ms
+2026-06-15 18:39:40.372 INFO recv DATA client=('127.0.0.1', 61641) seq=22 expected=17 duplicate_or_out_of_order
+2026-06-15 18:39:40.372 INFO send DATA seq=22 bytes=1245-1318 length=74
+2026-06-15 18:39:40.372 INFO recv duplicate ACK ack=17 base=17
+2026-06-15 18:39:40.372 INFO recv duplicate ACK ack=17 base=17
+2026-06-15 18:39:40.372 INFO send ACK client=('127.0.0.1', 61641) ack=17
+2026-06-15 18:39:40.684 INFO timeout base_seq=17; retransmit window [17,23)
+2026-06-15 18:39:40.684 INFO simulate loss client=('127.0.0.1', 61641) seq=17 length=72
+2026-06-15 18:39:40.684 INFO retransmit DATA seq=18 bytes=999-1076 length=78
+2026-06-15 18:39:40.684 INFO simulate loss client=('127.0.0.1', 61641) seq=18 length=78
+2026-06-15 18:39:40.684 INFO recv DATA client=('127.0.0.1', 61641) seq=19 expected=17 duplicate_or_out_of_order
+2026-06-15 18:39:40.684 INFO send ACK client=('127.0.0.1', 61641) ack=17
+2026-06-15 18:39:40.684 INFO retransmit DATA seq=19 bytes=1077-1117 length=41
+2026-06-15 18:39:40.685 INFO recv DATA client=('127.0.0.1', 61641) seq=20 expected=17 duplicate_or_out_of_order
+2026-06-15 18:39:40.685 INFO retransmit DATA seq=20 bytes=1118-1192 length=75
+2026-06-15 18:39:40.685 INFO send ACK client=('127.0.0.1', 61641) ack=17
+2026-06-15 18:39:40.685 INFO simulate loss client=('127.0.0.1', 61641) seq=21 length=52
+2026-06-15 18:39:40.685 INFO retransmit DATA seq=21 bytes=1193-1244 length=52
+2026-06-15 18:39:40.685 INFO recv DATA client=('127.0.0.1', 61641) seq=22 expected=17 duplicate_or_out_of_order
+2026-06-15 18:39:40.685 INFO retransmit DATA seq=22 bytes=1245-1318 length=74
+2026-06-15 18:39:40.685 INFO recv duplicate ACK ack=17 base=17
+2026-06-15 18:39:40.685 INFO send ACK client=('127.0.0.1', 61641) ack=17
+2026-06-15 18:39:40.685 INFO recv duplicate ACK ack=17 base=17
+2026-06-15 18:39:40.685 INFO recv duplicate ACK ack=17 base=17
+2026-06-15 18:39:40.996 INFO timeout base_seq=17; retransmit window [17,23)
+2026-06-15 18:39:40.996 INFO retransmit DATA seq=17 bytes=927-998 length=72
+gth=72 accepted
+2026-06-15 18:39:40.996 INFO send ACK client=('127.0.0.1', 61641) ack=18
+2026-06-15 18:39:40.996 INFO recv DATA client=('127.0.0.1', 61641) seq=18 length=78 accepted
+2026-06-15 18:39:40.996 INFO send ACK client=('127.0.0.1', 61641) ack=19
+2026-06-15 18:39:40.996 INFO retransmit DATA seq=18 bytes=999-1076 length=78
+2026-06-15 18:39:40.996 INFO recv DATA client=('127.0.0.1', 61641) seq=19 length=41 accepted
+2026-06-15 18:39:40.996 INFO retransmit DATA seq=19 bytes=1077-1117 length=41
+2026-06-15 18:39:40.996 INFO recv DATA client=('127.0.0.1', 61641) seq=20 length=75 accepted
+2026-06-15 18:39:40.996 INFO retransmit DATA seq=20 bytes=1118-1192 length=75
+2026-06-15 18:39:40.996 INFO send ACK client=('127.0.0.1', 61641) ack=21
+2026-06-15 18:39:40.996 INFO simulate loss client=('127.0.0.1', 61641) seq=21 length=52
+2026-06-15 18:39:40.996 INFO retransmit DATA seq=21 bytes=1193-1244 length=52
+2026-06-15 18:39:40.997 INFO recv DATA client=('127.0.0.1', 61641) seq=22 expected=21 duplicate_or_out_of_order
+2026-06-15 18:39:40.997 INFO retransmit DATA seq=22 bytes=1245-1318 length=74
+2026-06-15 18:39:40.997 INFO recv ACK seq=17 ack=18 RTT=1.41ms
+2026-06-15 18:39:40.997 INFO recv DATA client=('127.0.0.1', 61641) seq=23 expected=21 duplicate_or_out_of_order
+2026-06-15 18:39:40.997 INFO send ACK client=('127.0.0.1', 61641) ack=21
+2026-06-15 18:39:40.997 INFO recv ACK seq=18 ack=19 RTT=1.33ms
+2026-06-15 18:39:40.997 INFO recv DATA client=('127.0.0.1', 61641) seq=24 expected=21 duplicate_or_out_of_order
+2026-06-15 18:39:40.997 INFO send DATA seq=24 bytes=1385-1438 length=54
+2026-06-15 18:39:40.997 INFO send ACK client=('127.0.0.1', 61641) ack=21
+2026-06-15 18:39:40.997 INFO recv ACK seq=19 ack=20 RTT=1.13ms
+2026-06-15 18:39:40.997 INFO recv DATA client=('127.0.0.1', 61641) seq=25 expected=21 duplicate_or_out_of_order
+2026-06-15 18:39:40.997 INFO send DATA seq=25 bytes=1439-1506 length=68
+2026-06-15 18:39:40.997 INFO send ACK client=('127.0.0.1', 61641) ack=21
+2026-06-15 18:39:40.998 INFO recv ACK seq=20 ack=21 RTT=1.18ms
+2026-06-15 18:39:40.998 INFO simulate loss client=('127.0.0.1', 61641) seq=26 length=77
+2026-06-15 18:39:40.998 INFO send DATA seq=26 bytes=1507-1583 length=77
+2026-06-15 18:39:40.998 INFO recv duplicate ACK ack=21 base=21
+2026-06-15 18:39:40.998 INFO recv duplicate ACK ack=21 base=21
+2026-06-15 18:39:40.998 INFO recv duplicate ACK ack=21 base=21
+2026-06-15 18:39:40.998 INFO recv duplicate ACK ack=21 base=21
+2026-06-15 18:39:41.305 INFO timeout base_seq=21; retransmit window [21,27)
+2026-06-15 18:39:41.305 INFO simulate loss client=('127.0.0.1', 61641) seq=21 length=52
+2026-06-15 18:39:41.306 INFO retransmit DATA seq=22 bytes=1245-1318 length=74
+2026-06-15 18:39:41.306 INFO simulate loss client=('127.0.0.1', 61641) seq=22 length=74
+2026-06-15 18:39:41.306 INFO retransmit DATA seq=23 bytes=1319-1384 length=66
+2026-06-15 18:39:41.306 INFO simulate loss client=('127.0.0.1', 61641) seq=23 length=66
+2026-06-15 18:39:41.306 INFO recv DATA client=('127.0.0.1', 61641) seq=24 expected=21 duplicate_or_out_of_order
+2026-06-15 18:39:41.306 INFO retransmit DATA seq=24 bytes=1385-1438 length=54
+2026-06-15 18:39:41.306 INFO send ACK client=('127.0.0.1', 61641) ack=21
+2026-06-15 18:39:41.306 INFO recv DATA client=('127.0.0.1', 61641) seq=25 expected=21 duplicate_or_out_of_order
+2026-06-15 18:39:41.306 INFO send ACK client=('127.0.0.1', 61641) ack=21
+2026-06-15 18:39:41.306 INFO retransmit DATA seq=25 bytes=1439-1506 length=68
+2026-06-15 18:39:41.306 INFO simulate loss client=('127.0.0.1', 61641) seq=26 length=77
+2026-06-15 18:39:41.306 INFO retransmit DATA seq=26 bytes=1507-1583 length=77
+2026-06-15 18:39:41.306 INFO recv duplicate ACK ack=21 base=21
+2026-06-15 18:39:41.306 INFO recv duplicate ACK ack=21 base=21
+2026-06-15 18:39:41.617 INFO timeout base_seq=21; retransmit window [21,27)
+2026-06-15 18:39:41.617 INFO simulate loss client=('127.0.0.1', 61641) seq=21 length=52
+2026-06-15 18:39:41.617 INFO retransmit DATA seq=22 bytes=1245-1318 length=74
+2026-06-15 18:39:41.617 INFO recv DATA client=('127.0.0.1', 61641) seq=22 expected=21 duplicate_or_out_of_order
+2026-06-15 18:39:41.617 INFO retransmit DATA seq=23 bytes=1319-1384 length=66
+2026-06-15 18:39:41.617 INFO send ACK client=('127.0.0.1', 61641) ack=21
+2026-06-15 18:39:41.618 INFO retransmit DATA seq=24 bytes=1385-1438 length=54
+2026-06-15 18:39:41.618 INFO recv DATA client=('127.0.0.1', 61641) seq=23 expected=21 duplicate_or_out_of_order
+2026-06-15 18:39:41.618 INFO retransmit DATA seq=25 bytes=1439-1506 length=68
+2026-06-15 18:39:41.618 INFO send ACK client=('127.0.0.1', 61641) ack=21
+2026-06-15 18:39:41.618 INFO recv DATA client=('127.0.0.1', 61641) seq=24 expected=21 duplicate_or_out_of_order
+2026-06-15 18:39:41.618 INFO retransmit DATA seq=26 bytes=1507-1583 length=77
+2026-06-15 18:39:41.618 INFO send ACK client=('127.0.0.1', 61641) ack=21
+2026-06-15 18:39:41.618 INFO recv duplicate ACK ack=21 base=21
+2026-06-15 18:39:41.618 INFO recv DATA client=('127.0.0.1', 61641) seq=25 expected=21 duplicate_or_out_of_order
+2026-06-15 18:39:41.618 INFO recv duplicate ACK ack=21 base=21
+2026-06-15 18:39:41.618 INFO send ACK client=('127.0.0.1', 61641) ack=21
+2026-06-15 18:39:41.618 INFO recv duplicate ACK ack=21 base=21
+2026-06-15 18:39:41.618 INFO recv DATA client=('127.0.0.1', 61641) seq=26 expected=21 duplicate_or_out_of_order
+2026-06-15 18:39:41.618 INFO recv duplicate ACK ack=21 base=21
+2026-06-15 18:39:41.618 INFO send ACK client=('127.0.0.1', 61641) ack=21
+2026-06-15 18:39:41.929 INFO timeout base_seq=21; retransmit window [21,27)
+2026-06-15 18:39:41.929 INFO retransmit DATA seq=21 bytes=1193-1244 length=52
+2026-06-15 18:39:41.929 INFO recv DATA client=('127.0.0.1', 61641) seq=21 length=52 accepted
+2026-06-15 18:39:41.929 INFO retransmit DATA seq=22 bytes=1245-1318 length=74
+2026-06-15 18:39:41.929 INFO send ACK client=('127.0.0.1', 61641) ack=22
+2026-06-15 18:39:41.929 INFO retransmit DATA seq=23 bytes=1319-1384 length=66
+h=74 accepted
+2026-06-15 18:39:41.929 INFO send ACK client=('127.0.0.1', 61641) ack=23
+2026-06-15 18:39:41.929 INFO recv DATA client=('127.0.0.1', 61641) seq=23 length=66 accepted
+2026-06-15 18:39:41.929 INFO send ACK client=('127.0.0.1', 61641) ack=24
+2026-06-15 18:39:41.929 INFO simulate loss client=('127.0.0.1', 61641) seq=24 length=54
+2026-06-15 18:39:41.929 INFO retransmit DATA seq=24 bytes=1385-1438 length=54
+2026-06-15 18:39:41.929 INFO recv DATA client=('127.0.0.1', 61641) seq=25 expected=24 duplicate_or_out_of_order
+2026-06-15 18:39:41.929 INFO send ACK client=('127.0.0.1', 61641) ack=24
+2026-06-15 18:39:41.929 INFO retransmit DATA seq=25 bytes=1439-1506 length=68
+2026-06-15 18:39:41.930 INFO recv DATA client=('127.0.0.1', 61641) seq=26 expected=24 duplicate_or_out_of_order
+2026-06-15 18:39:41.930 INFO retransmit DATA seq=26 bytes=1507-1583 length=77
+2026-06-15 18:39:41.930 INFO send ACK client=('127.0.0.1', 61641) ack=24
+2026-06-15 18:39:41.930 INFO recv ACK seq=21 ack=22 RTT=1.29ms
+2026-06-15 18:39:41.930 INFO recv DATA client=('127.0.0.1', 61641) seq=27 expected=24 duplicate_or_out_of_order
+2026-06-15 18:39:41.930 INFO send ACK client=('127.0.0.1', 61641) ack=24
+2026-06-15 18:39:41.930 INFO send DATA seq=27 bytes=1584-1640 length=57
+2026-06-15 18:39:41.930 INFO recv ACK seq=22 ack=23 RTT=1.47ms
+2026-06-15 18:39:41.930 INFO recv DATA client=('127.0.0.1', 61641) seq=28 expected=24 duplicate_or_out_of_order
+2026-06-15 18:39:41.930 INFO send ACK client=('127.0.0.1', 61641) ack=24
+2026-06-15 18:39:41.930 INFO recv ACK seq=23 ack=24 RTT=1.46ms
+2026-06-15 18:39:41.930 INFO recv DATA client=('127.0.0.1', 61641) seq=29 expected=24 duplicate_or_out_of_order
+2026-06-15 18:39:41.930 INFO send DATA seq=29 bytes=1681-1730 length=50
+2026-06-15 18:39:41.930 INFO recv duplicate ACK ack=24 base=24
+) ack=24
+2026-06-15 18:39:41.931 INFO recv duplicate ACK ack=24 base=24
+2026-06-15 18:39:41.931 INFO recv duplicate ACK ack=24 base=24
+2026-06-15 18:39:41.931 INFO recv duplicate ACK ack=24 base=24
+2026-06-15 18:39:41.931 INFO recv duplicate ACK ack=24 base=24
+2026-06-15 18:39:42.241 INFO timeout base_seq=24; retransmit window [24,30)
+2026-06-15 18:39:42.241 INFO recv DATA client=('127.0.0.1', 61641) seq=24 length=54 accepted
+2026-06-15 18:39:42.241 INFO retransmit DATA seq=24 bytes=1385-1438 length=54
+2026-06-15 18:39:42.241 INFO send ACK client=('127.0.0.1', 61641) ack=25
+2026-06-15 18:39:42.241 INFO simulate loss client=('127.0.0.1', 61641) seq=25 length=68
+2026-06-15 18:39:42.241 INFO retransmit DATA seq=25 bytes=1439-1506 length=68
+2026-06-15 18:39:42.242 INFO recv DATA client=('127.0.0.1', 61641) seq=26 expected=25 duplicate_or_out_of_order
+2026-06-15 18:39:42.242 INFO retransmit DATA seq=26 bytes=1507-1583 length=77
+2026-06-15 18:39:42.242 INFO simulate loss client=('127.0.0.1', 61641) seq=27 length=57
+2026-06-15 18:39:42.242 INFO retransmit DATA seq=27 bytes=1584-1640 length=57
+2026-06-15 18:39:42.242 INFO simulate loss client=('127.0.0.1', 61641) seq=28 length=40
+2026-06-15 18:39:42.242 INFO retransmit DATA seq=28 bytes=1641-1680 length=40
+2026-06-15 18:39:42.242 INFO simulate loss client=('127.0.0.1', 61641) seq=29 length=50
+2026-06-15 18:39:42.242 INFO retransmit DATA seq=29 bytes=1681-1730 length=50
+2026-06-15 18:39:42.242 INFO recv ACK seq=24 ack=25 RTT=1.24ms
+2026-06-15 18:39:42.242 INFO recv duplicate ACK ack=25 base=25
+2026-06-15 18:39:42.550 INFO timeout base_seq=25; retransmit window [25,30)
+2026-06-15 18:39:42.550 INFO simulate loss client=('127.0.0.1', 61641) seq=25 length=68
+2026-06-15 18:39:42.550 INFO retransmit DATA seq=26 bytes=1507-1583 length=77
+2026-06-15 18:39:42.550 INFO recv DATA client=('127.0.0.1', 61641) seq=26 expected=25 duplicate_or_out_of_order
+2026-06-15 18:39:42.550 INFO send ACK client=('127.0.0.1', 61641) ack=25
+=57
+2026-06-15 18:39:42.550 INFO simulate loss client=('127.0.0.1', 61641) seq=27 length=57
+2026-06-15 18:39:42.550 INFO simulate loss client=('127.0.0.1', 61641) seq=28 length=40
+2026-06-15 18:39:42.550 INFO simulate loss client=('127.0.0.1', 61641) seq=29 length=50
+2026-06-15 18:39:42.551 INFO retransmit DATA seq=29 bytes=1681-1730 length=50
+2026-06-15 18:39:42.551 INFO recv duplicate ACK ack=25 base=25
+2026-06-15 18:39:42.862 INFO timeout base_seq=25; retransmit window [25,30)
+2026-06-15 18:39:42.862 INFO retransmit DATA seq=25 bytes=1439-1506 length=68
+2026-06-15 18:39:42.862 INFO simulate loss client=('127.0.0.1', 61641) seq=25 length=68
+2026-06-15 18:39:42.862 INFO recv DATA client=('127.0.0.1', 61641) seq=26 expected=25 duplicate_or_out_of_order
+2026-06-15 18:39:42.863 INFO send ACK client=('127.0.0.1', 61641) ack=25
+2026-06-15 18:39:42.863 INFO simulate loss client=('127.0.0.1', 61641) seq=27 length=57
+2026-06-15 18:39:42.863 INFO retransmit DATA seq=27 bytes=1584-1640 length=57
+2026-06-15 18:39:42.863 INFO recv DATA client=('127.0.0.1', 61641) seq=28 expected=25 duplicate_or_out_of_order
+2026-06-15 18:39:42.863 INFO retransmit DATA seq=28 bytes=1641-1680 length=40
+2026-06-15 18:39:42.863 INFO send ACK client=('127.0.0.1', 61641) ack=25
+2026-06-15 18:39:42.863 INFO recv DATA client=('127.0.0.1', 61641) seq=29 expected=25 duplicate_or_out_of_order
+2026-06-15 18:39:42.863 INFO send ACK client=('127.0.0.1', 61641) ack=25
+=50
+2026-06-15 18:39:42.863 INFO recv duplicate ACK ack=25 base=25
+2026-06-15 18:39:42.863 INFO recv duplicate ACK ack=25 base=25
+2026-06-15 18:39:42.863 INFO recv duplicate ACK ack=25 base=25
+2026-06-15 18:39:43.173 INFO timeout base_seq=25; retransmit window [25,30)
+2026-06-15 18:39:43.173 INFO retransmit DATA seq=25 bytes=1439-1506 length=68
+ength=68
+2026-06-15 18:39:43.173 INFO retransmit DATA seq=26 bytes=1507-1583 length=77
+2026-06-15 18:39:43.173 INFO simulate loss client=('127.0.0.1', 61641) seq=26 length=77
+2026-06-15 18:39:43.173 INFO recv DATA client=('127.0.0.1', 61641) seq=27 expected=25 duplicate_or_out_of_order
+2026-06-15 18:39:43.173 INFO retransmit DATA seq=27 bytes=1584-1640 length=57
+2026-06-15 18:39:43.173 INFO send ACK client=('127.0.0.1', 61641) ack=25
+2026-06-15 18:39:43.173 INFO retransmit DATA seq=28 bytes=1641-1680 length=40
+2026-06-15 18:39:43.173 INFO recv DATA client=('127.0.0.1', 61641) seq=28 expected=25 duplicate_or_out_of_order
+2026-06-15 18:39:43.173 INFO retransmit DATA seq=29 bytes=1681-1730 length=50
+2026-06-15 18:39:43.173 INFO recv duplicate ACK ack=25 base=25
+2026-06-15 18:39:43.173 INFO recv duplicate ACK ack=25 base=25
+2026-06-15 18:39:43.173 INFO send ACK client=('127.0.0.1', 61641) ack=25
+2026-06-15 18:39:43.175 INFO simulate loss client=('127.0.0.1', 61641) seq=29 length=50
+2026-06-15 18:39:43.483 INFO timeout base_seq=25; retransmit window [25,30)
+2026-06-15 18:39:43.483 INFO recv DATA client=('127.0.0.1', 61641) seq=25 length=68 accepted
+2026-06-15 18:39:43.483 INFO send ACK client=('127.0.0.1', 61641) ack=26
+2026-06-15 18:39:43.483 INFO recv DATA client=('127.0.0.1', 61641) seq=26 length=77 accepted
+2026-06-15 18:39:43.483 INFO retransmit DATA seq=26 bytes=1507-1583 length=77
+2026-06-15 18:39:43.483 INFO send ACK client=('127.0.0.1', 61641) ack=27
+2026-06-15 18:39:43.483 INFO recv DATA client=('127.0.0.1', 61641) seq=27 length=57 accepted
+2026-06-15 18:39:43.483 INFO send ACK client=('127.0.0.1', 61641) ack=28
+2026-06-15 18:39:43.483 INFO retransmit DATA seq=27 bytes=1584-1640 length=57
+2026-06-15 18:39:43.483 INFO recv DATA client=('127.0.0.1', 61641) seq=28 length=40 accepted
+2026-06-15 18:39:43.483 INFO retransmit DATA seq=28 bytes=1641-1680 length=40
+2026-06-15 18:39:43.483 INFO simulate loss client=('127.0.0.1', 61641) seq=29 length=50
+2026-06-15 18:39:43.483 INFO retransmit DATA seq=29 bytes=1681-1730 length=50
+2026-06-15 18:39:43.483 INFO recv ACK seq=25 ack=26 RTT=0.80ms
+2026-06-15 18:39:43.483 INFO recv ACK seq=26 ack=27 RTT=0.72ms
+2026-06-15 18:39:43.483 INFO recv ACK seq=27 ack=28 RTT=0.61ms
+2026-06-15 18:39:43.483 INFO recv ACK seq=28 ack=29 RTT=0.56ms
+2026-06-15 18:39:43.793 INFO timeout base_seq=29; retransmit window [29,30)
+2026-06-15 18:39:43.793 INFO simulate loss client=('127.0.0.1', 61641) seq=29 length=50
+2026-06-15 18:39:43.793 INFO retransmit DATA seq=29 bytes=1681-1730 length=50
+2026-06-15 18:39:44.105 INFO timeout base_seq=29; retransmit window [29,30)
+2026-06-15 18:39:44.106 INFO retransmit DATA seq=29 bytes=1681-1730 length=50
+2026-06-15 18:39:44.106 INFO recv DATA client=('127.0.0.1', 61641) seq=29 length=50 accepted
+2026-06-15 18:39:44.106 INFO send ACK client=('127.0.0.1', 61641) ack=30
+2026-06-15 18:39:44.106 INFO recv ACK seq=29 ack=30 RTT=0.37ms
+2026-06-15 18:39:44.106 INFO send FIN attempt=1
+2026-06-15 18:39:44.106 INFO recv FIN client=('127.0.0.1', 61641) packets=30 bytes=1730; send FIN_ACK ack=30
+2026-06-15 18:39:44.106 INFO recv FIN_ACK ack=30
+2026-06-15 18:39:44.109 INFO summary packets=30 total_sends=149 retransmissions=119 loss_rate=79.87 max_rtt=1.66 min_rtt=0.37 avg_rtt=1.18 std_rtt=0.31 stats_backend=statistics
